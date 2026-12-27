@@ -10,7 +10,7 @@
 
 This fork is maintained by [@jrmehle](https://github.com/jrmehle) and is primarily used to self-host the app. The intent is to keep the app running on a current platform with minimal changes to its behavior:
 
-- Ruby 3.4.4 → 4.0.9 (see [`.ruby-version`](.ruby-version))
+- Ruby 3.4.4 → 4.0.10 (see [`.ruby-version`](.ruby-version))
 - Rails 7.2 → 8.1
 - Dependency, devcontainer, and CI updates that came with those upgrades
 
@@ -31,7 +31,7 @@ The instructions below are for developers to get started with the app.
 
 ### Requirements
 
-- See `.ruby-version` file for required Ruby version (currently 4.0.9)
+- See `.ruby-version` file for required Ruby version (currently 4.0.10)
 - PostgreSQL >9.3 (ideally, latest stable version)
 
 After cloning the repo, the basic setup commands are:
